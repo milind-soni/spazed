@@ -1,0 +1,38 @@
+{
+  "name": "spazed",
+  "displayName": "Spazed",
+  "description": "Turns VS Code wait time into lightweight learning prompts.",
+  "version": "0.0.1",
+  "publisher": "your-name",
+  "engines": {
+    "vscode": "^1.90.0"
+  },
+  "categories": [
+    "Other"
+  ],
+  "main": "dist/extension.js",
+  "activationEvents": [
+    "onCommand:spazed.startDemo"
+  ],
+  "contributes": {
+    "commands": [
+      {
+        "command": "spazed.startDemo",
+        "title": "Spazed: Show Demo Flashcard"
+      }
+    ]
+  },
+  "scripts": {
+    "compile": "tsc -p ./",
+    "watch": "tsc -p ./ -w",
+    "lint": "eslint .",
+    "package": "vsce package"
+  },
+  "devDependencies": {
+    "@types/node": "^20.11.30",
+    "@types/vscode": "^1.90.0",
+    "eslint": "^8.57.0",
+    "typescript": "^5.4.5",
+    "vsce": "^2.15.0"
+  }
+}
